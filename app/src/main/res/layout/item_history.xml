@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="10dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/h_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2025-01-20"
+        android:textColor="#166534"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/h_steps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5342 steps"
+        android:textColor="#166534"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>
